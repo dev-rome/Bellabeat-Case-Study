@@ -1,0 +1,1836 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Activity_Sleep_Data' inline='true' name='federated.0ai9c920sw1pza18ohg7d1jnscqr' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Bellabeat_Master_Table' name='textscan.087zvtt06k878m165ewp80g4ckwn'>
+            <connection class='textscan' directory='C:/Users/hayne/Downloads' filename='Bellabeat_Data - combined_Data.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.087zvtt06k878m165ewp80g4ckwn' name='Bellabeat_Data - combined_Data.csv' table='[Bellabeat_Data - combined_Data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='Unique_Key' ordinal='0' />
+            <column datatype='integer' name='Id' ordinal='1' />
+            <column datatype='date' name='ActivityDate' ordinal='2' />
+            <column datatype='integer' name='TotalSteps' ordinal='3' />
+            <column datatype='real' name='TotalDistance' ordinal='4' />
+            <column datatype='real' name='TrackerDistance' ordinal='5' />
+            <column datatype='real' name='LoggedActivitiesDistance' ordinal='6' />
+            <column datatype='real' name='VeryActiveDistance' ordinal='7' />
+            <column datatype='real' name='ModeratelyActiveDistance' ordinal='8' />
+            <column datatype='real' name='LightActiveDistance' ordinal='9' />
+            <column datatype='real' name='SedentaryActiveDistance' ordinal='10' />
+            <column datatype='integer' name='VeryActiveMinutes' ordinal='11' />
+            <column datatype='integer' name='FairlyActiveMinutes' ordinal='12' />
+            <column datatype='integer' name='LightlyActiveMinutes' ordinal='13' />
+            <column datatype='integer' name='SedentaryMinutes' ordinal='14' />
+            <column datatype='integer' name='Calories' ordinal='15' />
+            <column datatype='string' name='DayOfWeek' ordinal='16' />
+            <column datatype='integer' name='TotalActiveMinutes' ordinal='17' />
+            <column datatype='integer' name='Minutes_Asleep' ordinal='18' />
+            <column datatype='integer' name='Time_In_Bed' ordinal='19' />
+            <column datatype='integer' name='Minutes_Awake_In_Bed' ordinal='20' />
+            <column datatype='integer' name='Unique ID Count' ordinal='21' />
+            <column datatype='real' name='Sleep Efficiency (%)' ordinal='22' />
+            <column datatype='string' name='User_Type' ordinal='23' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Unique_Key</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Unique_Key]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Unique_Key</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Id]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ActivityDate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[ActivityDate]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>ActivityDate</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TotalSteps</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TotalSteps]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>TotalSteps</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TotalDistance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TotalDistance]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>TotalDistance</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TrackerDistance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TrackerDistance]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>TrackerDistance</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LoggedActivitiesDistance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[LoggedActivitiesDistance]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>LoggedActivitiesDistance</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VeryActiveDistance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[VeryActiveDistance]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>VeryActiveDistance</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ModeratelyActiveDistance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ModeratelyActiveDistance]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>ModeratelyActiveDistance</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LightActiveDistance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[LightActiveDistance]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>LightActiveDistance</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SedentaryActiveDistance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[SedentaryActiveDistance]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>SedentaryActiveDistance</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VeryActiveMinutes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[VeryActiveMinutes]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>VeryActiveMinutes</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FairlyActiveMinutes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[FairlyActiveMinutes]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>FairlyActiveMinutes</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>LightlyActiveMinutes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[LightlyActiveMinutes]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>LightlyActiveMinutes</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SedentaryMinutes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SedentaryMinutes]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>SedentaryMinutes</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Calories</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Calories]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Calories</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DayOfWeek</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DayOfWeek]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>DayOfWeek</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TotalActiveMinutes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[TotalActiveMinutes]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>TotalActiveMinutes</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Minutes_Asleep</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Minutes_Asleep]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Minutes_Asleep</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time_In_Bed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Time_In_Bed]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Time_In_Bed</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Minutes_Awake_In_Bed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Minutes_Awake_In_Bed]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Minutes_Awake_In_Bed</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Unique ID Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Unique ID Count]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Unique ID Count</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sleep Efficiency (%)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Sleep Efficiency (%)]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>Sleep Efficiency (%)</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>User_Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[User_Type]</local-name>
+            <parent-name>[Bellabeat_Data - combined_Data.csv]</parent-name>
+            <remote-alias>User_Type</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Activity Date' datatype='date' name='[ActivityDate]' role='dimension' type='ordinal' />
+      <column caption='Day Of Week' datatype='string' name='[DayOfWeek]' role='dimension' type='nominal' />
+      <column caption='Fairly Active Minutes' datatype='integer' name='[FairlyActiveMinutes]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Id]' role='dimension' type='ordinal' />
+      <column caption='Light Active Distance' datatype='real' name='[LightActiveDistance]' role='measure' type='quantitative' />
+      <column caption='Lightly Active Minutes' datatype='integer' name='[LightlyActiveMinutes]' role='measure' type='quantitative' />
+      <column caption='Logged Activities Distance' datatype='real' name='[LoggedActivitiesDistance]' role='measure' type='quantitative' />
+      <column caption='Minutes Asleep' datatype='integer' name='[Minutes_Asleep]' role='measure' type='quantitative' />
+      <column caption='Minutes Awake In Bed' datatype='integer' name='[Minutes_Awake_In_Bed]' role='measure' type='quantitative' />
+      <column caption='Moderately Active Distance' datatype='real' name='[ModeratelyActiveDistance]' role='measure' type='quantitative' />
+      <column caption='Sedentary Active Distance' datatype='real' name='[SedentaryActiveDistance]' role='measure' type='quantitative' />
+      <column caption='Sedentary Minutes' datatype='integer' name='[SedentaryMinutes]' role='measure' type='quantitative' />
+      <column caption='Time In Bed' datatype='integer' name='[Time_In_Bed]' role='measure' type='quantitative' />
+      <column caption='Total Active Minutes' datatype='integer' name='[TotalActiveMinutes]' role='measure' type='quantitative' />
+      <column caption='Total Distance' datatype='real' name='[TotalDistance]' role='measure' type='quantitative' />
+      <column caption='Total Steps' datatype='integer' name='[TotalSteps]' role='measure' type='quantitative' />
+      <column caption='Tracker Distance' datatype='real' name='[TrackerDistance]' role='measure' type='quantitative' />
+      <column caption='Unique Key' datatype='integer' name='[Unique_Key]' role='dimension' type='ordinal' />
+      <column caption='User Type' datatype='string' name='[User_Type]' role='dimension' type='nominal' />
+      <column caption='Very Active Distance' datatype='real' name='[VeryActiveDistance]' role='measure' type='quantitative' />
+      <column caption='Very Active Minutes' datatype='integer' name='[VeryActiveMinutes]' role='measure' type='quantitative' />
+      <column caption='Bellabeat_Data - combined_Data.csv' datatype='table' name='[__tableau_internal_object_id__].[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]' role='measure' type='quantitative' />
+      <column-instance column='[User_Type]' derivation='None' name='[none:User_Type:nk]' pivot='key' type='nominal' />
+      <group caption='Action (Day Of Week)' hidden='true' name='[Action (Day Of Week)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[DayOfWeek]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/hayne/AppData/Local/Temp/TableauTemp/#TableauTemp_01mdps30vrbuf71c3hkt41butxyw.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/01/2026 07:36:36 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Unique_Key</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Unique_Key]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Unique_Key</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>864</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Id</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>33</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ActivityDate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[ActivityDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ActivityDate</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>31</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TotalSteps</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[TotalSteps]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TotalSteps</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>842</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TotalDistance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TotalDistance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TotalDistance</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>615</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TrackerDistance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TrackerDistance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TrackerDistance</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>613</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>LoggedActivitiesDistance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[LoggedActivitiesDistance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>LoggedActivitiesDistance</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>VeryActiveDistance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[VeryActiveDistance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>VeryActiveDistance</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>333</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ModeratelyActiveDistance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ModeratelyActiveDistance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ModeratelyActiveDistance</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>211</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>LightActiveDistance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[LightActiveDistance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>LightActiveDistance</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>491</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SedentaryActiveDistance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[SedentaryActiveDistance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SedentaryActiveDistance</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>VeryActiveMinutes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[VeryActiveMinutes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>VeryActiveMinutes</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>122</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>FairlyActiveMinutes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[FairlyActiveMinutes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>FairlyActiveMinutes</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>81</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>LightlyActiveMinutes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[LightlyActiveMinutes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>LightlyActiveMinutes</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>335</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SedentaryMinutes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[SedentaryMinutes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SedentaryMinutes</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>546</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Calories</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Calories]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Calories</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>718</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DayOfWeek</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[DayOfWeek]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DayOfWeek</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TotalActiveMinutes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[TotalActiveMinutes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TotalActiveMinutes</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>365</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Minutes_Asleep</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Minutes_Asleep]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Minutes_Asleep</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>257</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Time_In_Bed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Time_In_Bed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time_In_Bed</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>243</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Minutes_Awake_In_Bed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Minutes_Awake_In_Bed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Minutes_Awake_In_Bed</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>99</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Unique ID Count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Unique ID Count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Unique ID Count</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sleep Efficiency (%)</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Sleep Efficiency (%)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sleep Efficiency (%)</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>157</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>User_Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[User_Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>User_Type</remote-alias>
+              <ordinal>23</ordinal>
+              <family>Bellabeat_Data - combined_Data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:User_Type:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Very Active&quot;</bucket>
+            </map>
+            <map to='#5081ae'>
+              <bucket>&quot;Sedentary&quot;</bucket>
+            </map>
+            <map to='#7eaed3'>
+              <bucket>&quot;Lightly Active&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Fairly Active&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Bellabeat_Data - combined_Data.csv' id='Bellabeat_Data - combined_Data.csv_B16ED64B07794CF3A86A1050177A3232'>
+            <properties context=''>
+              <relation connection='textscan.087zvtt06k878m165ewp80g4ckwn' name='Bellabeat_Data - combined_Data.csv' table='[Bellabeat_Data - combined_Data#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='Unique_Key' ordinal='0' />
+                  <column datatype='integer' name='Id' ordinal='1' />
+                  <column datatype='date' name='ActivityDate' ordinal='2' />
+                  <column datatype='integer' name='TotalSteps' ordinal='3' />
+                  <column datatype='real' name='TotalDistance' ordinal='4' />
+                  <column datatype='real' name='TrackerDistance' ordinal='5' />
+                  <column datatype='real' name='LoggedActivitiesDistance' ordinal='6' />
+                  <column datatype='real' name='VeryActiveDistance' ordinal='7' />
+                  <column datatype='real' name='ModeratelyActiveDistance' ordinal='8' />
+                  <column datatype='real' name='LightActiveDistance' ordinal='9' />
+                  <column datatype='real' name='SedentaryActiveDistance' ordinal='10' />
+                  <column datatype='integer' name='VeryActiveMinutes' ordinal='11' />
+                  <column datatype='integer' name='FairlyActiveMinutes' ordinal='12' />
+                  <column datatype='integer' name='LightlyActiveMinutes' ordinal='13' />
+                  <column datatype='integer' name='SedentaryMinutes' ordinal='14' />
+                  <column datatype='integer' name='Calories' ordinal='15' />
+                  <column datatype='string' name='DayOfWeek' ordinal='16' />
+                  <column datatype='integer' name='TotalActiveMinutes' ordinal='17' />
+                  <column datatype='integer' name='Minutes_Asleep' ordinal='18' />
+                  <column datatype='integer' name='Time_In_Bed' ordinal='19' />
+                  <column datatype='integer' name='Minutes_Awake_In_Bed' ordinal='20' />
+                  <column datatype='integer' name='Unique ID Count' ordinal='21' />
+                  <column datatype='real' name='Sleep Efficiency (%)' ordinal='22' />
+                  <column datatype='string' name='User_Type' ordinal='23' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Select a Persona' name='[Action1_8253453052A94148B9EBC987083BCAB2]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Bellabeat Insights' type='sheet' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Bellabeat Insights' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Activity vs Calories'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Steps vs. Calories Burned</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Activity_Sleep_Data' name='federated.0ai9c920sw1pza18ohg7d1jnscqr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0ai9c920sw1pza18ohg7d1jnscqr'>
+            <column datatype='integer' name='[Calories]' role='measure' type='quantitative' />
+            <column caption='Day Of Week' datatype='string' name='[DayOfWeek]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Id]' role='dimension' type='ordinal' />
+            <column caption='Total Steps' datatype='integer' name='[TotalSteps]' role='measure' type='quantitative' />
+            <column caption='User Type' datatype='string' name='[User_Type]' role='dimension' type='nominal' />
+            <column-instance column='[Calories]' derivation='Avg' name='[avg:Calories:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[TotalSteps]' derivation='Avg' name='[avg:TotalSteps:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Id]' derivation='None' name='[none:Id:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[User_Type]' derivation='None' name='[none:User_Type:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[Action (Day Of Week)]'>
+            <groupfilter function='level-members' level='[DayOfWeek]' user:ui-action-filter='[Action1_8253453052A94148B9EBC987083BCAB2]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[Action (Day Of Week)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:TotalSteps:qk]' scope='cols' value='Average Daily Steps' />
+            <format attr='title' class='0' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Calories:qk]' scope='rows' value='Average Calories Burned' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:User_Type:nk]' />
+              <lod column='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:Id:ok]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='true' exclude-intercept='false' fit='linear' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-transparency' value='231' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-color' value='#00000067' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Calories:qk]</rows>
+        <cols>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:TotalSteps:qk]</cols>
+      </table>
+      <simple-id uuid='{FCFE97AD-EEB6-484D-8023-2D01AEF8AD7D}' />
+    </worksheet>
+    <worksheet name='Sleep Quality by Persona'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Sleep Efficiency Across User Types</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Activity_Sleep_Data' name='federated.0ai9c920sw1pza18ohg7d1jnscqr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0ai9c920sw1pza18ohg7d1jnscqr'>
+            <column caption='Day Of Week' datatype='string' name='[DayOfWeek]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sleep Efficiency (%)]' role='measure' type='quantitative' />
+            <column caption='User Type' datatype='string' name='[User_Type]' role='dimension' type='nominal' />
+            <column-instance column='[Sleep Efficiency (%)]' derivation='Avg' name='[avg:Sleep Efficiency (%):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[DayOfWeek]' derivation='None' name='[none:DayOfWeek:nk]' pivot='key' type='nominal' />
+            <column-instance column='[User_Type]' derivation='None' name='[none:User_Type:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[Action (Day Of Week)]'>
+            <groupfilter function='level-members' level='[DayOfWeek]' user:ui-action-filter='[Action1_8253453052A94148B9EBC987083BCAB2]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[Action (Day Of Week)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='cell-w' value='20' />
+            <format attr='cell-h' value='20' />
+            <format attr='cell' value='20' />
+            <format attr='cell-q' value='100' />
+            <format attr='text-format' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Sleep Efficiency (%):qk]' value='p0%' />
+            <format attr='height' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:User_Type:nk]' value='81' />
+            <format attr='width' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:DayOfWeek:nk]' value='81' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Sleep Efficiency (%):qk]' palette='blue_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Sleep Efficiency (%):qk]' />
+              <text column='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Sleep Efficiency (%):qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.7999999523162842' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#ffffff' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:User_Type:nk]</rows>
+        <cols>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:DayOfWeek:nk]</cols>
+      </table>
+      <simple-id uuid='{3F4C2E39-CF06-4327-9D37-7DCA2DA5A690}' />
+    </worksheet>
+    <worksheet name='Weekly Activity Trends'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Daily Step Patterns by Day of Week</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Activity_Sleep_Data' name='federated.0ai9c920sw1pza18ohg7d1jnscqr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0ai9c920sw1pza18ohg7d1jnscqr'>
+            <column caption='Day Of Week' datatype='string' name='[DayOfWeek]' role='dimension' type='nominal' />
+            <column caption='Total Steps' datatype='integer' name='[TotalSteps]' role='measure' type='quantitative' />
+            <column-instance column='[TotalSteps]' derivation='Avg' name='[avg:TotalSteps:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[DayOfWeek]' derivation='None' name='[none:DayOfWeek:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:DayOfWeek:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Monday&quot;</bucket>
+              <bucket>&quot;Tuesday&quot;</bucket>
+              <bucket>&quot;Wednesday&quot;</bucket>
+              <bucket>&quot;Thursday&quot;</bucket>
+              <bucket>&quot;Friday&quot;</bucket>
+              <bucket>&quot;Saturday&quot;</bucket>
+              <bucket>&quot;Sunday&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:TotalSteps:qk]' scope='rows' value='Average Daily Steps' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:DayOfWeek:nk]' value='127' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:TotalSteps:qk]</rows>
+        <cols>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:DayOfWeek:nk]</cols>
+      </table>
+      <simple-id uuid='{CB3DDF29-A796-4A85-9C45-8262AC1A2045}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Bellabeat Insights'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>Bellabeat User Activity &amp; Sleep Analysis</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98306' id='15' param='vert' type-v2='layout-flow' w='99064' x='468' y='847'>
+            <zone h='3919' id='16' type-v2='title' w='99064' x='468' y='847'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='2860' id='17' type-v2='text' w='99064' x='468' y='4766'>
+              <formatted-text>
+                <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Exploring how activity level affects sleep efficiency and calorie burn across four Bellabeat user personas</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='91527' id='13' type-v2='layout-basic' w='99064' x='468' y='7626'>
+              <zone h='45763' id='7' param='horz' type-v2='layout-flow' w='99064' x='468' y='7626'>
+                <zone h='45763' id='5' type-v2='layout-basic' w='99064' x='468' y='7626'>
+                  <zone h='45763' id='3' name='Weekly Activity Trends' w='99064' x='468' y='7626'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='45764' id='9' name='Sleep Quality by Persona' w='49532' x='468' y='53389'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='45764' id='11' name='Activity vs Calories' w='42686' x='50000' y='53389'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='45764' id='12' name='Activity vs Calories' pane-specification-id='0' param='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:User_Type:nk]' type-v2='color' w='6846' x='92686' y='53389'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book'>Bellabeat User Activity &amp; Sleep Analysis</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1100' minheight='1100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='19' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98306' id='18' param='vert' type-v2='layout-flow' w='99064' x='468' y='847'>
+                <zone h='3919' id='16' type-v2='title' w='99064' x='468' y='847'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='2860' id='17' type-v2='text' w='99064' x='468' y='4766'>
+                  <formatted-text>
+                    <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='11'>Exploring how activity level affects sleep efficiency and calorie burn across four Bellabeat user personas</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45763' id='3' is-fixed='true' name='Weekly Activity Trends' w='99064' x='468' y='7626'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45764' id='9' is-fixed='true' name='Sleep Quality by Persona' w='49532' x='468' y='53389'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45764' id='11' is-fixed='true' name='Activity vs Calories' w='42686' x='50000' y='53389'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='45764' id='12' name='Activity vs Calories' pane-specification-id='0' param='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:User_Type:nk]' type-v2='color' w='6846' x='92686' y='53389'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{788635F3-7FC1-49EA-AA5B-B31E864ED02A}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Weekly Activity Trends'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:TotalActiveMinutes:qk]</field>
+            <field>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:DayOfWeek:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{CF09C3B6-673F-47E5-8F6D-D02AAC98ECC4}' />
+    </window>
+    <window class='worksheet' name='Sleep Quality by Persona'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Sleep Efficiency (%):qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[:Measure Names]</field>
+            <field>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[avg:Sleep Efficiency (%):qk]</field>
+            <field>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:DayOfWeek:nk]</field>
+            <field>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:User_Type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BF9244CD-7B24-47C8-B2EB-15AFDBFF5F31}' />
+    </window>
+    <window class='worksheet' name='Activity vs Calories'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:User_Type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0ai9c920sw1pza18ohg7d1jnscqr].[none:Id:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{34DF98C6-24DB-4910-92E0-480C57F02C84}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Bellabeat Insights'>
+      <viewpoints>
+        <viewpoint name='Activity vs Calories'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sleep Quality by Persona'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Weekly Activity Trends'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{C5F39C11-BE41-4788-BE93-9410929DB1A6}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Activity vs Calories' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAbjklEQVR4nO2daXMkR3rff3X1fQFoXI2Tc3CGw+FwhjSHHC5Fr7TakIO7uixH+I1t+YP5
+      AzgcCoX1xseuYiVZWtlacUmR3F2Ss5wBGugDZ6PRd1VXVfoF2M3B4KoCuoFudP7eTAzwR1Zm
+      Vj9dlfkcqQghBBLJiKL2qiE/duRX61XvR3uefvRL24/xjcK8+dGepO+ZAbiu61nrOE5f2vXb
+      9iBo/Y7Pj96r1q8BDMK8+dFeigFIJMOI7kXUNpts75SIJ+LUm22CmoOrBmk3q8RSk8QiwX73
+      UyLpC4qXRbAQDs++/DV1YZCMJzB0BafVwIinsFstMplZXNdFURRPF3VdF1X19vDxo+1n24Og
+      9asXQni6J52PwFXfv35pTxufpyeA2aijhyMklCCObaMhUIwQrWqZcHwCTdMAuv+ehW3b6Lqn
+      S+M4Dqqq+rqRXtv2049+af2OT1EUT/MshMB1XU/azlrB6wdqEObNj/a08XlqIRRNsPxKwtPF
+      JJJhQi6CJSONNADJSCMN4JohhKDRdnFc6eD3gjSAa0ah1qZiOqzuW0gTOBtpANcE2xUUqhb7
+      LYepqE5IV7D9OZlHEmkA14RcxWIsrGNoCs/3TAKqgiHv7pl42gbtxFIoqsKh56oQoCieHSiS
+      /qEoB/dJVxXmEwF0xX+c0SjiyQBsq0VudYXEzALZ1XXSySAOGo5tEYmNMTudBvoXzdfPtq9a
+      29FdNHJzPh5gu2EzFdHRFf/tXmdtx4F4nN6TAWi6AapCLruO2aghxuMoVotwNIFtmV2vo1f8
+      hk34cen7bXsQtOAtDOGs8U2G1W6bfiI8/XqCB2Xe/M7xuT3BbatFIDrGG7dmsEwT22oitAns
+      Vp3wRBpVVRFCeA6F8KPtdNxPKEQ/+jEo4+tHKETn2n5ia6563vxoTxufJwMIhmPMhWMAhEJB
+      CH0b/RmNeOqARDKoyH0CyUgjDUAy0kgDkIw00gAkI400AMlIIw1AMtJ4TorfKBYxYilajQYh
+      TeCoBrbZIJpIkx6X2WKS4cSTAehGAKvVIBhLoWoaLi52o0ogPkazvo+TjHa9j15wXRfbtj1r
+      /bjH/bY9CFq/4+t1wauOxqs3f1Dmzav2tPF5S4pvNjAiCVqNGq5QMcI6RmgCu1kjnkrLpPgL
+      aGVSfP+1PUiKj7MYjR/zm3FPHZBIBhW5CJaMNN6eIZKRpm07/MXPPsW0bP7sdx8SDl6fj418
+      AkjO5Be/XuXBrTl+/MF9fvqLr666Oz3l+piypG+8Mpfmf/z8V4QCBm++On/V3ekp0gAkZ5JJ
+      J/n3P3wb23YZS0Q8bz8OA9IAJJ6IR0JX3YW+4MkAXLvNbrlCKhGl1mwfeIK1IHarRiQ+RkCX
+      S4lBQAhBodbGcgSzUV1WhfCAp/Lodtsk+81TrECSqAGKquBaJlooinBcMpkZWR79ErRn6Wtt
+      gWm7pEIahWqb+bguy6PTg/LotmXhKgpu26LhKAR1gSvAqlcIRVLSE3wBbS89wVFFsNsyaTdd
+      YkEdVVVH1hMshKBtOxi61v1cnN8THIlx89V735aWOKhB07mI4uPbS9JfDE1hORnEdgUBTRnZ
+      ukCuK/ivP/0Yq+2wPDvOh49unaj19ulVlO63lKoeFMJSOj/rVa8lPUFTFYIjviar1JsYus6f
+      /+hdvsntnKod7ZmSXEuSsTCaqvBf/uofeeNW5lSt3AaVXDsUReHf/u7D7v9PexWUTwDJSCOf
+      AJKRxHVdSqWSNIBBwnZc1ksNcntN5sfCLKejsvJ2D7Ftm62tLdbW1mg2mySTSe/l0R3HQVNV
+      HCFQAaEoiG8zjuRNujjZnTq5vQbfbNb4D+8v84+/3WE5Hb3qbg01QggsyyKfz1MoFLAsi+np
+      ae7fv08sdlDq01tSfKvBRjFP3dYRwiEe1LCFiuvahCIJMjOT3Qv66ZxX3XUupd4Z33qpwZNb
+      E5TqFv/v2Q6aerSdjtZPnm+vtS//zaBphRC0Wi3y+Tz5fB5FUZidneWtt94iHA4f+VtPBuC0
+      TVqEiBhtai2BUHWUtkkgFMGxrb6WRx/WkucvayvNNp/n9okENB4tjh1yJgohuDEZ5e+/3mIi
+      GuC1TIJ4SD92Tr3OtZ8vjvMkxQ/SHAshqNfrrK2tsbm5SSgUYn5+nvfeew/DMLracyfFa0aQ
+      WMgkkRgnbruEdAWhGthWg1A0MVDl0QehHPdx2q829nj/9iTPt2rs1ttMJ7+LrlRVlcxYhMzY
+      6dW2/ZR/72dS/CDMseu6VCoVVlZWKJfLRKNRFhYWuHfv3pE2LlwePRCOkgkf8z465CGyrhCs
+      bOwzlYoQDRl9vdZkPMRna2Vqps2SfLc/F47jsL29zdraGpVKhVQqxfLyMo8ePTr3OnSkd4H+
+      5rN10skI//y0yB8/uU3Q8P5U8sut6Rg10yaoqxiadL94QQhBu92mWCySz+dptVpMTk5y9+5d
+      IpGI58C50xhpA6i1LL7/5hI7lSYty+6rAQDErlEyuV8+/22eZ/kd/uC914iEAifqOovYQqFA
+      oVDAdV1mZ2d5+PAhkch3r4i9ykob3TsCfPD6HD/55QoLUwmS0eBVd+faslOu8cWzAj989y5/
+      8bNP+U8fvXvo90IIGo0Gq6urbG1tYRgG8/PzPH78mGCwv/dlpA1gIh7mD987OVRW0hsMXaNl
+      tdndrxMMHHzkXNelWq2yurrK7u4u0WiUmZkZ7ty505NXG694ygjzguM4A5EQ4zjOwCdrvIjf
+      8Xnd2Rm00ohrGyWe53d4NZMgn1unVqsRi8VYWloinT44aHFgSyNKrhdCHGT0qYr3NMjzYts2
+      xWKRYqGAW6+zrU9w+/ZtUqlUX6/rFU8GYDXrbJcO9lpblkNAaeOoB0nx0WSaRCx8diOSgUAI
+      wXrFQgAhXWU62tvt3074QbFYJJfLYZomc3Nz3L9/n0gkMnBhM55egVzXIb+WpdqwCEejBAwV
+      p9XEiKewW00ymYxMir8ErV/9cQeM2wI26zZzMZ1spc1SwuhJUnyz2SSXy1EsFg8ce5kMmUyG
+      QCBw5fN22vg8GUBlu0hur8FYPEzTtAnqgKpjm03CiQmmJlJyDXBO7WWvAYQQFGttTEeQDGqM
+      h/VzrQE0TaNarZLNZtne3u6GH8zOzmIYxiHtVc/xhdcAiclZ7k16upZkwFEUhUz85H340+jE
+      0K+srFCtVolGoywtLR0bfjAsyEWw5FQ6MfS5XI5arcbY2BjLy8uk02kUReFXzwr8/Msv+OHj
+      uySiwxcaIw1AcohO+MHGxgbr6+vdGPq7d+8Sj8dRFAXbtlEUhXK1wadPc3z0/j3+8m/+hf/8
+      4/euuvu+kQYgAejG0BcKBRRFYWZmhkePHh0KP3gZXdcwrTZbpRpBYzg/SsPZa8mFEUJQq9W6
+      MfSBQID5+XmePHlCIOBtjRALB/noe/d5ltvmz37v4dl/MIBIA7gGuEIgxEFRrFN1rku5XGZt
+      bY1SqUQkEmFpaYlXX30VTdN8bcd2yKSTZNLJ83b9ypEGMOQIIchX2jhCkApppEKHb6lt2+zu
+      7rK+vt6NoV9cXOTNN9/sbr2OaglF8FEevVSuMD4xTq1aQ1McXDV0UB49Mdb3MGLJyQggHlRJ
+      BDXW9y2SQQ3bttnc3CSbzWJZFul0mlu3bpFMJgfOE3vVeCuPbplsbeQhEGN7Z4+JVBTHaqGH
+      Y7i2I8ujX5L2JH2h1qbWNLH2NilvFXFdl8nJSRYWFrrVD05Dlkc/g3p5m8Jek6mUhtmoYkZ0
+      FFTatQqhqCyPfhHtecujd2JuCoUC6+vrKIrC3Nwcrz15QjAYHLho0KvUnja+c4VDH/oTRUFB
+      hkOfV+t3fNVqlWKxyObmJkII5ufnWVxcPBR+0NFKAzig5+HQ8j3y8ugkjuRyue525fLyMk+e
+      PDnyoZf4Z6B2gay2w08+WaHtuPz+w2XikfPFrAw7ne3KbDZLqVQimUwyPz/PnTt3Tj0hRuKf
+      gTKAL1a3eX1pkrFYkH/6usDvP1ruaftCCD75ZpPsVoU78+PcmRuMpAz4ruRHNpul0WiQTCa7
+      25WdR7ffAmSSsxkoA1ieTvK3n6+hayoPXpnqefuOK8jtVPnT92/zlz9/euUGYFkWuVyOjY0N
+      TNMknU7z2muvdWNuJP1noAxgIhHmR49v4riiL4WqNFVBU1V+9tnalbxeCSFoNpvk83k2NjZw
+      XZepqSkePXp0qG6l5PIYKAMACAX61yVFUfjonRtUGibJaBDHcfp2rQ6dmJvON71hGCwuLnZL
+      fnR2gSRXw8AZwHmw7IMPspeKa6qqkIr1N25dCNFdxO7u7hKLxZibm+P27duXWvJDcjaek+I3
+      tzYxIika9RohXeAoBo7ZJJI8SIm8Krb3G/zd5+sAfPjGAuOx3rzaCCH47PkWezWT9+/NoZ3x
+      Su44Djs7O926lZ1F7BtvvCG/4QcYTwagqgq20EkYYAeDCNfGbdUJxlOYjSpOKo7rup7Lcbuu
+      67m03Vnt/np1mw9ez6AqCr9a3eKDexlfbZ+kXduuUmmY3M4k+bvPs3z/jfkj2k7iSKFQoNls
+      MjExwY0bN4jFYt2tStd1T9258TNvfvV+zxLwUx69F3N8WdrTxnfEANpmk51SGRSN6ZkpVMBs
+      NnFch1qtge1APBqAyCR2s0ZyfPJKQyHeuZPhf328Agj+4O1XUFW1J97EaChArdVmt2oSCwe7
+      p663Wi2KxSKFQgHbtpmZmeHhw4dEo1FP7fod34ucdVL8y1rpCT7AVyiE1azzP3/yUzQb/vWf
+      /Alxjz6X6xYKIQQUdqvs100WJ8KsrR1UP9A0jbm5OWZmZk7cuRnkqhDHMcoGcKSFQDjKK7Pj
+      fPF8h8CIbkULIahUKuwWsuzs7FApRpienub999+X4QfXjGNNSAuEMM7ILrpuOI5DqVQim80e
+      Kvnx+uuvo2mar28cyfBw7B2tVOssLS1x3c9x6CSO5PN5arUa4+Pj3Lx5k1QqJT2xI8KxBjCW
+      SlFtXb8PgBAC0zTZ3Nwkl8vRarWYnZ3thh+cRavtENBV1CE1DlcIKqZDxNAInLWvOyIcawBb
+      xTxqInPZfekLLx6bWSgUAMhkMjx69IhAIOD5tearYpVG28VxBe/enOi5EezWTH5TqBAJaLy1
+      NIaiKJSaNo22y0zMQO/BK2mu0iYWUMlVLJaSgTOT6EeBY+/+zTuv8fRZAVcAQzhHnfCDTt3K
+      YDBIJpPhvffeO1Tyw88xO3sNmw9eTfPL1T3MtkO4xyEbXxUrfO9Wmi+LFUp1i1jIoN52mY7q
+      5KsWS8mLn5TiCEEiqFG1HFwBMqj6NEeY08ZxAa1THn2PYChMy7QJ6+6h8ujJ+OnHe14GnRj6
+      Z8+eUavVCIfDLC0tcffu3Z4sXhfGQ/zD0x2SEYNQH4oATCdCfLxaomk5vDoTBxRsR1Bvu2g9
+      etrMxgwK1TbJoIaugu2KMz3c150jnwyznOMf/ulTNC2K+u191gNBHMuiaisEVJcmKm6rhBFP
+      USnvEosEr8QT7DgOW1tbFAoFqtUqyWSShYUFJiYmDi1iT7qWn35kkkHmx8Ld657VZ7/jW54I
+      M50IENBUFHGwbz0ZVmnaDtMRrdveRTzBOpCJHuxsbFQtLPfgoIy5mIaC9AR/K1YwdANd1+nI
+      a3vb1G1BKqZgtlWCwkUNR2nXK4QT6Uv1BJum2S3W2jk288VF7DDnBMdf+puYDi/WdOilJ7jl
+      Oiwng+SrbQQquqZIRxhAaGyODz8MkH2+iv7tGiCRniWR9nStvnDcsZkPHjw4cuJIj4476zuu
+      EHxZqOC4grszMa4iVm4spLG6bxHSFIwRfg861oQ28yu0WjaWC1dR80oIQb1eZ319nUKhQCgU
+      YnZ2lnfeeYdQaPhKcL/MynadaFAnqKt8Xaxwf2Hs0O+FEGzWDx7v01G9Lz6JVEjvVpEb5TTL
+      Yw3AMi329spc5vep67rs7++TzWYpl8sEg0EWFhb44IMPCAQC18oxFQ5obO63MDT12N2knYZN
+      WD8Y73bDZqrH53hJvuPI7Ntm/aDg0m6VYJ8fzZ1E8EKhQLlcJpFIsLS0xIMHD7rva5eRtXXZ
+      xII6X1RaKIrCmwuJI783NIVG2wUFwvrZN6FmOew1HdIRnbAx2O57IQS/+E2WtY0S/+bJPeKR
+      q32iHzEARdVJpuf4o1v3+7JFZllWN/zgxRj6RCIxMokjub0Gby+PEzRUvi7sM5U4HFWaCulo
+      yoHhx4Nnv4OWWw6zcYO1fYsbY4N94v3WXpW1jRI/+Fd3+O9/+xn/8aVT4y+bIwagGUHM/S2+
+      2qmQ/jYf4CK8WMIvn8/jOA7pdJp79+6NbPWDm1MxPl4p4Qp4eMwTALx98Du4QlC3HIZhKkMB
+      g3KtyfPCDrEr/vaHE9YApgvtSgnTAf0ci2AhBI1Go3tspmEYTE1N8fbbbxMOh0c+sjKoa3zv
+      9sGpg714xZuNBahYDouJwS8kloiG+PH37lPY3uePfueNq+7OUQOo7W2xt1+j7ep0Xj+F61Ct
+      NQgaKtVmm5AmcLRvPcGJcUIBHcuyWFtbY2Njg3A4zOTkJDMzM9y4cUPG0PcZQ1OYCA/HF4qi
+      KMymk8wOyKEaR2YtNjbF8vw0z7Kl7uuP6zjslssYok2pZjGRjGFbu+iROI3NDTKZWarVKoFA
+      gMePHx/5wL/ssetlTvBx+qv2PPZ7fDInuK+eYBcjmkRzcrQFGMrBz5r1GiIQIGjotNsmQtFo
+      1fYJRcfQNI2JiQmmprxVc5Pl0b9D5gT3X+vLE1zbeEpDnWZueuogGhTQAyHuvfba8d8mw7Dy
+      kkhO4Ogr0PQtnE8/gfg40Ze+PIZ9x0YIwermPrqmMp8+fvcFwHZc/vcvV2hZDr9zf56p1NVH
+      u0r6w5FngqLqRCNB6uU9zGvmIf91dof8bo2nuT1WNson6p5vlFmcTPDR4xv889PiJfZQctkc
+      +9JnmSb5wsYw5sKcSqVhMZ+OMzsepdq0TtTNTcT5Olfirz9Z5dbs2Ik6yfBzrAGUyhXA4tNP
+      /uWSu9NfHt+ZZXVzn726yRvLkyfqoiGDP35yix88WuLOwvgl9lBy2Ry7jM7MTLLXUrn1ysJl
+      96ev6JrK9x8sdv9/2q6foWsY5/ECSoaKY58Amzu77K6uEhqbuOz+SCSXyrFPgGRqkh/8+A6R
+      67YIkEhe4vjKcE6T33y9wuz8HCpgW02yhW1SkQAWOq5Zw8HAsQ7Ko0+n5UJRMpwcawDbpT22
+      Vos0nQ+Ia6AHwkSCBuVyGVtoRGIRRKtBMJbCatRwnMSVlUe/aNuDoJWhEP3V+gqFAEiPp9gz
+      A4S/XSHYVgvbtpmcnqHatIgYCiIaw27ViaenRvak+Lbjsl5qMJMIEQnqp2pPQoZC9F/r+6Ds
+      cCxJItzGEaArB6EQCwsHO0KJQ0F8gxHRd1V8vFJiYTzCx6sl3r+VRr/uxVSBptmm3W6TiA1H
+      9OlZHBlFa3+L364W2N2rX/viuBfFdgUTsSDZ3Xo3buo6s1Wq8lf/53NUBT58dJvbi70/yvay
+      OWIARiRJZmoc2+ZSk+KHkTcXUvwqV2ZhPEqu1GAmefhV6LrxZXaDDx/dYiwe5u8/e34tDODI
+      CTHn5bqdEONH+3+/2WFxIsKzrRrv306D617LE2KaZpv/9tefYLXb/Lvfe4uxxNlBgkO5BpD4
+      w3YF49Egq2od4Q5lPWFPhIMGf/6jd69VSqt8y+8BDxZS/Cpf5uZUDMNDGRPJ4HA9zPiKSYYN
+      3nlFho0MI54MwGmbFLf3mJuZJLueJxbSD5VHTyWiZzcikQwgnhbBwnUpbm7itmoUSk0yMxO4
+      ZhMjnsJuNclkMriu6zljzHVdz04XP9p+tj0IWr/6juPMiw68Z/wNwlz4nQc4fnzengC2RbPR
+      ZHJqBlfbR1MEWiSO3aheenn005BJ8Ye10hN8wIV3gfRAiJs3bwCQ8HCYnEQyLMgtC8lIIw1A
+      MtJIA5CMNNIAJCONNADJSCMNQDLSeAyFENi2g6pAy7IxVHBVHbdtEghF0NTrGv4lue54MgDb
+      avF8fYO56TSFjS1CAR3HcVBUDU0Pkpmd6oYie8GP1u8Jhv3qx6CMz4/eaz86DkQ/ucZXPW9+
+      tS/++yKeDEBRNXBtdrc3QAvjuBau4wAKygshEH6K53rVKoriuyhvP/rRL63f8XnV+w1vuO7a
+      k/TeDEDRmJ+bQ1UVbEcQMDRQNFzbQg+EujelX3Ecfm56v/rRzziVfoyvEwrhRes3FGIQ5s2v
+      Fi4QCqFqGpHIMdk/hoymlgw3chdIMtJIA5CMNNIAJCONNADJSCMNQDLSSAOQjDQePcFNsvkt
+      EmGDcsMirAscdJx2i0higplJeYyQZDjxmBIZJhIKYNkuYV1FaCq0moRiSdrNOo6TlOXRL6CV
+      5dH7q/VdHv1lbKuF7TgkYjFatktIE7ixJHarRnJyWibFX0Ark+L7r+1JUvzC/DzwUkH0pEyQ
+      lww3chEsGWmkAUhGGmkAkpFGGoBkpJEGIBlppAFIRhpfGS3NWoVqyyakCRwtiN2sEk1OEAkF
+      +tU/iaSv+DojLJd9zl69zXgyhmM20aMJHMsik5mV5dEvQetXL8ujH3Dh8ugdVFUjaIBtW6AZ
+      tGr7hGLj0hN8Aa30BPdf27ND8mbnF4/+0GdmvkQySPgyAL9lKCSSQUfuAklGGmkAkpFGGoBk
+      pJEGIBlppAFIRhpfu0DCddiv1okEdVw1gGM1CUVisjy6ZGjxZQDZ59+gx8ap7pdx7TaKEUAp
+      15jLTPsq2+26rq/y4V49mudpexC0fvCq95oP3NG++K+XPgzCvPnRKopy/vLoXbFhUN3bIxjU
+      EK4LlokR0LoVi/24pv1qvRrAedq+aq2fEule2+4YQD+qQw/KvPkJITlpjn0ZwNzCEm3bRVUB
+      RUU4DppuXMr5ANe1Jr7f8fk1Fi/aft6/QdCeNj5/nmBVIxB4IbbEY+yPRDKoyF0gyUgjDUAy
+      0kgDkIw00gAkI400AMlIIw1AMtL4DIWweb6SIx4xcFQDu1UnmkwznpI1QiXDia+k+JWnv6FQ
+      arK4MINoNTESKexWk0wmI5PiL0HrVy+T4g84bXy+DMC2bfZKe7huG1SDdqtOJJk+qBLhOAOR
+      FO84zpUnYfdzfF4T3WVS/Hf0LCle13UmpyZf+MnkiVqJZBiQi2DJSCMNQDLSSAOQjDTSACQj
+      jTQAyUgjDUAy0vjaBq1X96k22wcHZWsh7EaVaGqCaDjYr/5JJH3FnyOsbbK6XiQSNLDNJkYs
+      iW2asjz6JWn96qUn+ICelUcvrGVBi2A7FugBmtUy4fiELI9+Aa0sj95/bc88wYs3XwVeKp8h
+      K0ZLhhhfBtBBlkmXXBfkLpBkpJEGIBlppAFIRpoLGUC1UsZ2PO+iSiQDx7kNQNgW5UqdYrHY
+      y/5IJJfK+Z8ACrSadVzkjpBkeDnXNiiAohncuHHTlxdTIhk0/j/tuqJg7eKyagAAAABJRU5E
+      rkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Bellabeat Insights' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sleep Quality by Persona' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Weekly Activity Trends' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
